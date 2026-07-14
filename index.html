@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EKBKG Support</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --blue: #2563eb;
+      --blue-hover: #1d4ed8;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #ffffff;
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.25rem;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 2.5rem 2rem;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .content p {
+      margin-bottom: 1rem;
+      font-size: 0.975rem;
+    }
+
+    .content p:last-of-type {
+      margin-bottom: 1.75rem;
+    }
+
+    .telegram-link {
+      color: var(--blue);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .telegram-link:hover {
+      text-decoration: underline;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: var(--blue);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--blue-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1.25rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 2rem 1.25rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>EKBKG Support</h1>
+      <p class="subtitle">Support for the EKBKG mobile application</p>
+
+      <div class="content">
+        <p>Добро пожаловать в службу поддержки EKBKG.</p>
+        <p>Если у вас возникли вопросы, предложения или проблемы при использовании приложения, свяжитесь с нами.</p>
+        <p>Telegram: <a class="telegram-link" href="https://t.me/stor3367" target="_blank" rel="noopener noreferrer">https://t.me/stor3367</a></p>
+        <p>Мы стараемся отвечать как можно быстрее.</p>
+        <p>Спасибо, что пользуетесь EKBKG!</p>
+      </div>
+
+      <a class="btn" href="https://t.me/stor3367" target="_blank" rel="noopener noreferrer">Open Telegram</a>
+    </article>
+  </main>
+
+  <footer>
+    © 2025 EKBKG. All rights reserved.
+  </footer>
+</body>
+</html>
